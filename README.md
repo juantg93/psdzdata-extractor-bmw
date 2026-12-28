@@ -7,7 +7,7 @@
 **Crea, a partir de un archivo TAL, un pack de psdzdata reducido — justo lo necesario para esa
 actualización, en lugar de un psdzdata completo de ~300&nbsp;GB.**
 
-[📥 Descargar la última versión](../../releases/latest) ·
+[📥 Descargar la última versión](releases/latest) ·
 [🌐 mapmanager.app](https://mapmanager.app) ·
 [💬 Telegram](https://t.me/juantg93)
 
@@ -66,7 +66,7 @@ Español, English, Français, Русский, Deutsch, Italiano, Português y Po
 
 ### Descargas
 
-Las versiones compiladas están en la sección **[Releases](../../releases)** de este repositorio. El
+Las versiones compiladas están en la sección **[Releases](releases)** de este repositorio. El
 código fuente de este proyecto no se publica.
 
 ### Licencia
@@ -117,7 +117,7 @@ Spanish, English, French, Russian, German, Italian, Portuguese and Polish.
 
 ### Downloads
 
-Compiled builds are published under **[Releases](../../releases)**. This project's source code is not published.
+Compiled builds are published under **[Releases](releases)**. This project's source code is not published.
 
 ### License
 
