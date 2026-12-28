@@ -43,10 +43,6 @@ El programa tiene una sola pantalla, con tres pasos:
 | **2. Adjuntar y comprobar el TAL** | Adjuntas el archivo TAL de la actualización. El programa comprueba que **todo** lo que pide esté disponible en tu psdzdata, con la versión exacta — si no coincide al 100%, no te deja continuar, para que nunca generes un pack incompleto. Un TAL que no pide instalar software tampoco permite crear el pack. |
 | **3. Crear el pack** | Elige dónde guardarlo y pulsa "Crear PSdZData". El `.7z` resultante contiene una carpeta `psdzdata` lista para usar con E-Sys. |
 
-<div align="center">
-<img src="docs/screenshots/es-acerca-de.png" alt="Acerca de" width="720" />
-</div>
-
 > **Importante:** el TAL debe haberse generado en un equipo con la **misma versión** de psdzdata que
 > el que vas a usar para crear el pack. El programa lo detecta y te avisa si no coincide.
 >
