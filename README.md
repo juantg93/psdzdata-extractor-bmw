@@ -9,7 +9,7 @@ actualización, en lugar de un psdzdata completo de ~300&nbsp;GB.**
 
 [📥 Descargar la última versión](releases/latest) ·
 [🌐 mapmanager.app](https://mapmanager.app) ·
-[💬 Telegram](https://t.me/juantg93)
+[💬 Telegram](https://t.me/mapmanagerservices)
 
 🇪🇸 [Español](#español) &nbsp;|&nbsp; 🇬🇧 [English](#english)
 

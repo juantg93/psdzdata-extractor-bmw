@@ -13,7 +13,7 @@ actualización de software BMW, sin necesitar el psdzdata completo (~300 GB) don
   pack, montaje por enlaces duros, compresión vía `7z.exe` con cancelación y limpieza del `.7z` a medio
   crear, configuración persistida. 49 pruebas xunit, todas en verde.
 - Soporta las piezas en formato carpeta (`swe\<clase>\<clase>_<id>_<versión>\full\...`), bloquea TALs sin
-  software y comprime con `-mx1` (antes `-mx5`). Publicado en la release v1.0.1; comprobado en E-Sys (todas las SWE disponibles).
+  software y comprime con `-mx1` (antes `-mx5`). Publicado como release v1.0.0 (sustituye a las publicadas antes); comprobado en E-Sys (todas las SWE disponibles).
 - Lógica **probada contra datos reales** de este equipo, incluido un caso real traído por el usuario
   (un TAL generado con solo la DME del coche, sobre un equipo con dos psdzdata válidos a la vez: reveló
   y permitió corregir el fallo de ambigüedad, ver [decisiones.md](decisiones.md)).
