@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="docs/screenshots/es-crear-pack.png" alt="MapManager - PSdZData Extractor" width="720" />
-
 # MapManager · PSdZData Extractor
 
 **Crea, a partir de un archivo TAL, un pack de psdzdata reducido — justo lo necesario para esa
@@ -36,6 +34,8 @@ Es una herramienta **gratuita e independiente**, sin relación con BMW AG, hecha
 ### Cómo usarlo
 
 El programa tiene una sola pantalla, con tres pasos:
+
+<img src="docs/screenshots/es-crear-pack.png" alt="MapManager - PSdZData Extractor" width="720" />
 
 | | |
 |---|---|
