@@ -4,14 +4,16 @@
 
 Programa WinUI 3 (identidad MapManager) que, a partir de un archivo TAL y un psdzdata full instalado
 en el equipo, crea un pack de psdzdata reducido (comprimido en `.7z`) con justo lo necesario para esa
-actualización de software BMW: no hay que enviar al cliente un psdzdata completo (~300 GB).
+actualización de software BMW, sin necesitar el psdzdata completo (~300 GB) donde se use.
 
 ## Hecho (28 dic 2026)
 
 - **Core** (`PSdZDataExtractor.Core`): lectura de TAL, comprobación y búsqueda en un psdzdata,
   detección entre varias instalaciones candidatas (sin ambigüedad), validación TAL×psdzdata, plan del
   pack, montaje por enlaces duros, compresión vía `7z.exe` con cancelación y limpieza del `.7z` a medio
-  crear, configuración persistida. 46 pruebas xunit, todas en verde.
+  crear, configuración persistida. 49 pruebas xunit, todas en verde.
+- Soporta las piezas en formato carpeta (`swe\<clase>\<clase>_<id>_<versión>\full\...`), bloquea TALs sin
+  software y comprime con `-mx1` (antes `-mx5`). Publicado en la release v1.0.1; comprobado en E-Sys (todas las SWE disponibles).
 - Lógica **probada contra datos reales** de este equipo, incluido un caso real traído por el usuario
   (un TAL generado con solo la DME del coche, sobre un equipo con dos psdzdata válidos a la vez: reveló
   y permitió corregir el fallo de ambigüedad, ver [decisiones.md](decisiones.md)).

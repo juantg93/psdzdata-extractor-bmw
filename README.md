@@ -22,13 +22,13 @@ actualización, en lugar de un psdzdata completo de ~300&nbsp;GB.**
 ### ¿Qué es esto?
 
 Cuando E-Sys calcula una actualización de software de un BMW, genera un archivo **TAL**: la lista
-exacta de piezas de software que hay que instalar. Para aplicar esa actualización en un equipo remoto
-hace falta un **psdzdata**, pero la instalación completa de BMW ocupa alrededor de 300&nbsp;GB — enviar
-eso a un cliente solo para una actualización puntual no tiene sentido.
+exacta de piezas de software que hay que instalar. Para aplicar esa actualización hace falta un
+**psdzdata**, y la instalación completa de BMW ocupa alrededor de 300&nbsp;GB.
 
-**PSdZData Extractor** resuelve esto: a partir de tu TAL y de un psdzdata completo ya instalado en tu
-equipo, genera un pack comprimido (`.7z`) con **únicamente** lo que esa actualización concreta necesita,
-listo para que el cliente lo copie en su carpeta `psdzdata` y E-Sys pueda trabajar con normalidad.
+**PSdZData Extractor** crea un psdzdata personalizado a partir de un TAL: lee qué pide, lo busca en un
+psdzdata completo ya instalado en tu equipo y genera un archivo comprimido (`.7z`) con las carpetas
+base para conectar con el coche más el software de ese TAL, con la misma estructura de carpetas que el
+original.
 
 Es una herramienta **gratuita e independiente**, sin relación con BMW AG, hecha por
 [MapManager](https://mapmanager.app).
@@ -40,8 +40,8 @@ El programa tiene una sola pantalla, con tres pasos:
 | | |
 |---|---|
 | **1. Comprobar psdzdata** | El programa busca un psdzdata completo instalado en tu equipo (rutas habituales, o la que tú elijas) y comprueba que esté íntegro. | 
-| **2. Adjuntar y comprobar el TAL** | Adjuntas el archivo TAL de la actualización. El programa comprueba que **todo** lo que pide esté disponible en tu psdzdata, con la versión exacta — si no coincide al 100%, no te deja continuar, para que nunca generes un pack incompleto. |
-| **3. Crear el pack** | Elige dónde guardarlo y pulsa "Crear PSdZData". El `.7z` resultante incluye lo necesario para la conexión con el coche más el software concreto que pide el TAL. |
+| **2. Adjuntar y comprobar el TAL** | Adjuntas el archivo TAL de la actualización. El programa comprueba que **todo** lo que pide esté disponible en tu psdzdata, con la versión exacta — si no coincide al 100%, no te deja continuar, para que nunca generes un pack incompleto. Un TAL que no pide instalar software tampoco permite crear el pack. |
+| **3. Crear el pack** | Elige dónde guardarlo y pulsa "Crear PSdZData". El `.7z` resultante contiene una carpeta `psdzdata` lista para usar con E-Sys. |
 
 <div align="center">
 <img src="docs/screenshots/es-acerca-de.png" alt="Acerca de" width="720" />
@@ -50,8 +50,8 @@ El programa tiene una sola pantalla, con tres pasos:
 > **Importante:** el TAL debe haberse generado en un equipo con la **misma versión** de psdzdata que
 > el que vas a usar para crear el pack. El programa lo detecta y te avisa si no coincide.
 >
-> Este programa **no incluye archivos de codificación** (CAFD): solo lo que hace falta para la
-> actualización de software. Si necesitas codificar, esa es otra tarea.
+> El pack **no es un psdzdata completo**: sirve para el TAL con el que se creó. De codificación (CAFD)
+> solo incluye los archivos que ese TAL pide.
 
 ### Requisitos
 
@@ -90,13 +90,13 @@ de mapas BMW y mucho más, en **[mapmanager.app](https://mapmanager.app)**.
 ### What is this?
 
 When E-Sys calculates a BMW software update, it generates a **TAL** file: the exact list of software
-parts that need installing. Applying that update on a remote computer normally requires a full
-**psdzdata** install, but BMW's complete install is around 300&nbsp;GB — sending that to a customer for
-a single update makes no sense.
+parts that need installing. Applying that update requires
+**psdzdata**, and BMW's complete install is around 300&nbsp;GB.
 
-**PSdZData Extractor** solves this: from your TAL and a full psdzdata already installed on your
-computer, it builds a compressed pack (`.7z`) with **only** what that specific update needs, ready for
-the customer to drop into their `psdzdata` folder so E-Sys can work normally.
+**PSdZData Extractor** builds a custom psdzdata from a TAL: it reads what the TAL asks for, looks it up
+in a full psdzdata already installed on your computer and creates a compressed file (`.7z`) with the
+base folders needed to connect to the car plus the software for that TAL, keeping the original folder
+structure.
 
 A **free, independent** tool, not affiliated with BMW AG, made by [MapManager](https://mapmanager.app).
 
@@ -104,7 +104,8 @@ A **free, independent** tool, not affiliated with BMW AG, made by [MapManager](h
 
 One screen, three steps: **check the installed psdzdata**, **attach and check the TAL** (it must match
 your psdzdata 100%, by design — the tool refuses to build an incomplete pack), and **create the pack**.
-Does not include coding (CAFD) files: only what the software update itself needs.
+A TAL with no software to install cannot be packed. The pack is not a complete psdzdata, and the only
+coding (CAFD) files it carries are the ones the TAL asks for.
 
 ### Requirements
 

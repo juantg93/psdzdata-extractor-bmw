@@ -22,7 +22,7 @@ archivos en disco antes de comprimir**, y para eso basta con C# normal:
   duplicar su contenido, solo crear una entrada de directorio nueva que apunta al mismo dato. Si el
   enlace duro falla (por ejemplo, origen y destino en discos distintos), se copia el archivo como
   alternativa.
-- `Generador7z` lanza `7z.exe` como proceso externo (`a -t7z -mx5 -bb1 -bd`) sobre esa carpeta ya
+- `Generador7z` lanza `7z.exe` como proceso externo (`a -t7z -mx1 -bb1 -bd`) sobre esa carpeta ya
   montada. `-bb1` hace que 7z imprima una línea `+ ruta\relativa` por cada archivo que añade (formato
   comprobado contra el `7z.exe` real incluido, versión 26.02); se parsea esa línea para dar progreso
   archivo a archivo (`ProgresoCompresion`), con el total ya conocido de antemano (no se intenta leer de
@@ -77,12 +77,20 @@ publicado, en `Herramientas/7zip/`. El programa nunca depende de que el usuario 
 
 ## Formato y nombre del pack
 
-- Comprimido `.7z`, compresión normal (`-mx5`).
+- Comprimido `.7z`, compresión rápida (`-mx1`). Medido sobre las carpetas base del 4.62.12 (~9 GB,
+  i7-10750H, 28 dic 2026):
+
+  | Formato | Tiempo | Tamaño |
+  |---|---|---|
+  | **7z `-mx1`** | **51 s** | **1,38 GB** |
+  | 7z `-mx3` | 68 s | 1,37 GB |
+  | 7z `-mx5` | 305 s | 1,06 GB |
+  | zip `-mx1` | 79 s | 2,01 GB |
+  | zip `-mx5` | 620 s | 1,73 GB |
 - Nombre fijo (sin pedir datos al usuario): `MapManager_PSdZDataExtractor_v<versión psdzdata>.7z`
   (`NombrePack.cs`). La versión sale del `*.ver` del psdzdata de origen.
 - Dentro, junto a la carpeta `psdzdata\`, un `.txt` (`TextoAcompanante.cs`) con la versión de psdzdata
-  incluida y los datos de MapManager, bilingüe (ES/EN), porque el pack lo recibe un cliente que puede
-  no leer español.
+  incluida y los datos de MapManager, bilingüe (ES/EN).
 
 ## Interfaz (WinUI 3)
 

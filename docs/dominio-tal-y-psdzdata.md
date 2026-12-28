@@ -9,6 +9,9 @@
   contiene el software. Nombre de archivo: `<clase>_<id>.<tipo>.<main>_<sub>_<patch>`, todo en minúsculas
   salvo la versión (numérica). Una misma entrega es un grupo de archivos con el mismo `<id>.<versión>`
   y distinta extensión (`.bin`, `.bsw`, `.xml`; en CAFD, `.caf`).
+- Algunas piezas (generaciones recientes, en `btld`, `swfl`, `swfk`, `flsl`) no son archivos sueltos sino
+  una **carpeta propia**: `swe\<clase>\<clase>_<id>_<main>_<sub>_<patch>\full\...`. Se copia entera,
+  conservando las subcarpetas. Las dos formas conviven en la misma carpeta de clase.
 - `kiswb` y `mainseries` se dividen por serie (`F020`, `G045`, ...); la lista de series de un lite y un full
   no tiene por qué coincidir.
 
@@ -16,8 +19,8 @@
 
 Las carpetas `extLibs`, `kiswb`, `mainseries`, `mapping`, `security`, `temp` **copiadas enteras**, sin
 filtrar por serie, son justo lo que E-Sys necesita para mostrar la pantalla de conexión con el coche.
-No llevan nada de `swe\`: los CAFD de codificación no se incluyen, porque este programa no asiste
-codificación (decisión del usuario, ver [decisiones.md](decisiones.md)).
+No llevan nada de `swe\`: de ahí solo se copia lo que pide el TAL (incluidos sus CAFD, nunca el resto;
+ver [decisiones.md](decisiones.md)).
 
 ## El TAL
 
