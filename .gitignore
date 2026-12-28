@@ -1,0 +1,7 @@
+# Repositorio público: solo README, LICENSE, docs y releases. Nunca el código fuente.
+*
+!.gitignore
+!README.md
+!LICENSE
+!docs/
+!docs/**

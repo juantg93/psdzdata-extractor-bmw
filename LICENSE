@@ -1,0 +1,89 @@
+MapManager - PSdZData Extractor
+Copyright (c) 2026 MapManager (juantg93). Todos los derechos reservados.
+All rights reserved.
+
+-------------------------------------------------------------------------------
+Español
+-------------------------------------------------------------------------------
+
+Esta licencia se aplica a los archivos ejecutables compilados ("el Software")
+publicados en la sección "Releases" de este repositorio. El código fuente de
+este proyecto no se publica y no está cubierto por esta licencia porque no se
+distribuye.
+
+Se concede permiso, de forma gratuita, a cualquier persona que obtenga el
+Software, para:
+
+  1. Usar el Software libremente, con cualquier fin personal o profesional.
+  2. Redistribuir el Software TAL CUAL se publica (el mismo archivo, sin
+     modificar), siempre que se conserve este aviso de licencia y se indique
+     claramente que MapManager es el autor original.
+
+NO se concede permiso para:
+
+  1. Modificar, descompilar, desensamblar o aplicar ingeniería inversa al
+     Software, ni intentar derivar su código fuente, salvo en la medida en que
+     esto esté permitido de forma imperativa por la ley aplicable a pesar de
+     esta limitación.
+  2. Redistribuir versiones modificadas del Software.
+  3. Usar el nombre "MapManager", sus marcas o su identidad visual para
+     promocionar productos derivados sin permiso expreso.
+  4. Vender el Software o cobrar por su distribución.
+
+El Software se proporciona "TAL CUAL", sin garantía de ningún tipo, expresa o
+implícita, incluyendo pero sin limitarse a las garantías de comerciabilidad,
+idoneidad para un propósito particular y no infracción. En ningún caso los
+autores o titulares de los derechos de autor serán responsables de ninguna
+reclamación, daño u otra responsabilidad derivada del uso del Software.
+
+Este proyecto es una herramienta independiente y no tiene relación con BMW AG.
+
+-------------------------------------------------------------------------------
+English
+-------------------------------------------------------------------------------
+
+This license applies to the compiled executable files ("the Software")
+published under this repository's "Releases" section. This project's source
+code is not published and is not covered by this license because it is not
+distributed.
+
+Permission is hereby granted, free of charge, to any person obtaining the
+Software, to:
+
+  1. Use the Software freely, for any personal or professional purpose.
+  2. Redistribute the Software AS PUBLISHED (the same file, unmodified),
+     provided this license notice is kept and MapManager is clearly credited
+     as the original author.
+
+Permission is NOT granted to:
+
+  1. Modify, decompile, disassemble or reverse-engineer the Software, or
+     otherwise attempt to derive its source code, except to the extent this
+     is mandatorily permitted by applicable law notwithstanding this
+     restriction.
+  2. Redistribute modified versions of the Software.
+  3. Use the "MapManager" name, trademarks or visual identity to promote
+     derivative products without express permission.
+  4. Sell the Software or charge for its distribution.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+This project is an independent tool and is not affiliated with BMW AG.
+
+-------------------------------------------------------------------------------
+Aviso sobre 7-Zip / Notice about 7-Zip
+-------------------------------------------------------------------------------
+
+Este Software incluye binarios de 7-Zip (7z.exe, 7z.dll), con copyright de
+Igor Pavlov, distribuidos bajo la licencia GNU LGPL. Ver el archivo
+"Herramientas/7zip/License.txt" incluido junto al ejecutable para el texto
+completo de esa licencia, que es independiente de la de este Software.
+
+This Software bundles 7-Zip binaries (7z.exe, 7z.dll), copyright Igor Pavlov,
+distributed under the GNU LGPL license. See the "Herramientas/7zip/License.txt"
+file shipped alongside the executable for that license's full text, which is
+separate from this Software's license.
