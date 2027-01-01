@@ -1,6 +1,6 @@
 <div align="center">
 
-# MapManager · PSdZData Extractor
+# PSdZData Extractor
 
 **Crea, a partir de un archivo TAL, un pack de psdzdata reducido — justo lo necesario para esa
 actualización, en lugar de un psdzdata completo de ~300&nbsp;GB.**
